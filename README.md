@@ -1,4 +1,13 @@
 ## Hi there 👋
+I'm Michael Okogie,I am a SAIT student in the Information Technology Services program based in Calgary, Alberta.
+Here's my [X](https://x.com/Tobyokogie) and [Email](mailto:okogiejobs@gmail.com)
+
+My goal is to work towards being a cloud engineer, with devops in the cloud as the final goal.
+
+The first major flag or goal I'd like to capture in this journey is to finish the LTC guide by madebygps and land a junior solutions architect role as an internship.
+
+This README file will be updated with each milestone for each step up until and date.
+My journey begins today - May 3rd, 2026.
 
 <!--
 **MichaelOkogie/MichaelOkogie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

@@ -17,6 +17,6 @@ I’m especially interested in:
  - PowerShell and Infrastructure as Code
  - DevOps practices and systems administration
 
-Featured Lab
-Check out my Kojay Enterprises repository to explore my Windows Server lab. 
-- It documents my hands-on work with virtualized enterprise infrastructure, Windows Server, Active Directory, networking, and related services.
+Featured Labs
+- Check out my Kojay Enterprises repository to explore my Windows Server lab. 
+It documents my hands-on work with virtualized enterprise infrastructure, Windows Server, Active Directory, networking, and related services.
